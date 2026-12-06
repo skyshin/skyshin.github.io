@@ -97,6 +97,7 @@ html[data-lang="en"] h1 { letter-spacing: -0.02em; }
 .creds { display: grid; grid-template-columns: repeat(2, minmax(0, max-content)); gap: 14px 48px; margin: 44px 0 0; padding-top: 22px; border-top: 1px solid var(--line); justify-content: start; }
 .creds dt { font-size: 13px; color: var(--ink-2); }
 .creds dd { margin: 0; font-weight: 700; font-size: 15px; }
+.creds .cert { grid-column: 1 / -1; }
 
 /* Demo */
 .demo { margin: 0; display: grid; gap: 14px; overflow-x: clip; overflow-clip-margin: 0; padding: 6px 4px; }
