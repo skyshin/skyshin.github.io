@@ -220,6 +220,21 @@ details p { margin: 10px 0 0; color: var(--ink-2); }
 .foot { margin-top: 64px; padding-top: 20px; padding-bottom: 28px; border-top: 1px solid #333f4e; font-size: 14px; color: #8a96a3; }
 .foot p { margin: 0; color: #8a96a3; }
 
+/* Products page */
+.hero-plain .lead { margin-bottom: 0; }
+.product { display: grid; grid-template-columns: 240px 1fr; gap: 16px 48px; padding: 32px 0; border-top: 1px solid var(--line); align-items: start; }
+.product.lead-product { border-top: 2px solid var(--ink); }
+.product-art { background: var(--paper); padding: 16px; }
+.product-art svg { display: block; width: 100%; height: auto; }
+.product h3 { font-size: 26px; margin: 4px 0 8px; }
+.product p { margin: 0; max-width: 40em; }
+.product ul { margin: 14px 0 0; padding-left: 18px; }
+.product li { margin: 5px 0; }
+.product li::marker { color: var(--seal); }
+.offers.three { grid-template-columns: repeat(3, 1fr); gap: 0 40px; }
+.offers.three .offer { border-top: 1px solid var(--line); }
+.more { margin: 24px 0 0; font-weight: 600; }
+
 /* Responsive */
 @media (max-width: 960px) {
   .hero-grid, .bg-grid, .contact-grid { grid-template-columns: 1fr; }
@@ -227,7 +242,7 @@ details p { margin: 10px 0 0; color: var(--ink-2); }
   .steps { grid-template-columns: 1fr 1fr; }
   .steps li::after { display: none; }
 }
-@media (max-width: 900px) {
+@media (max-width: 980px) {
   .menu { display: inline-block; }
   .nav {
     display: none; position: absolute; top: 64px; left: 0; right: 0;
@@ -238,8 +253,15 @@ details p { margin: 10px 0 0; color: var(--ink-2); }
   .nav a { padding: 10px 0; font-size: 17px; }
   .bar-actions { margin-left: auto; }
   .bar-actions .btn-small { display: none; }
-  .rows, .offers, .standards > div { grid-template-columns: 1fr; }
+  .nav.nav-short { display: flex; position: static; flex-direction: row; gap: 18px; background: none; border: 0; padding: 0; }
+  .nav.nav-short a { padding: 0; font-size: 15px; }
+  .nav-short + .bar-actions { margin-left: 0; }
+  .rows, .offers, .offers.three, .standards > div { grid-template-columns: 1fr; }
   .offer:nth-child(2) { border-top-width: 1px; border-top-color: var(--line); }
+}
+@media (max-width: 640px) {
+  .product { grid-template-columns: 1fr; }
+  .product-art { max-width: 240px; }
 }
 @media (max-width: 520px) {
   body { font-size: 16px; }
