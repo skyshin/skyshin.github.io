@@ -113,9 +113,9 @@ html[data-lang="en"] h1 { letter-spacing: -0.02em; }
 .doc-lines { list-style: none; margin: 0; padding: 0; font-family: var(--serif); font-size: 15px; line-height: 1.85; }
 .stamp {
   position: absolute; right: 18px; bottom: 16px;
-  font-family: var(--serif); font-weight: 900; font-size: 15px; color: var(--seal);
-  border: 2.5px solid var(--seal); border-radius: 50%; width: 64px; height: 64px;
-  display: grid; place-items: center; transform: rotate(-14deg); opacity: .85;
+  font-family: var(--serif); font-weight: 900; font-size: 15px; color: #c0392b;
+  border: 2.5px solid #c0392b; border-radius: 50%; width: 64px; height: 64px;
+  display: grid; place-items: center; transform: rotate(-14deg); opacity: 1;
 }
 .demo-arrow { height: 22px; display: grid; place-items: center; }
 .demo-arrow span { width: 2px; height: 100%; background: var(--blue); position: relative; }
@@ -129,7 +129,7 @@ html[data-lang="en"] h1 { letter-spacing: -0.02em; }
 .out-block code { font-family: var(--mono); font-size: 13px; line-height: 1.65; color: var(--ink); }
 .out-report p { margin: 0; font-size: 15px; }
 .demo figcaption { font-size: 14px; color: var(--ink-2); display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: baseline; }
-.replay { font: inherit; font-size: 13px; font-weight: 600; background: none; border: 0; color: var(--blue); cursor: pointer; padding: 0; text-decoration: underline; text-underline-offset: 3px; }
+.replay { font: inherit; font-size: 13px; font-weight: 600; background: none; border: 0; color: var(--blue); cursor: pointer; padding: 8px 6px; min-height: 24px; text-decoration: underline; text-underline-offset: 3px; }
 
 /* The one orchestrated moment: document becomes data */
 @media (prefers-reduced-motion: no-preference) {
@@ -137,7 +137,7 @@ html[data-lang="en"] h1 { letter-spacing: -0.02em; }
   .demo.play .demo-arrow span { animation: grow .5s ease-out .9s both; transform-origin: top; }
   .demo.play .out-data { animation: reveal .5s ease-out 1.35s both; }
   .demo.play .out-report { animation: reveal .5s ease-out 1.9s both; }
-  @keyframes stamp { from { opacity: 0; transform: rotate(-14deg) scale(1.8); } to { opacity: .85; transform: rotate(-14deg) scale(1); } }
+  @keyframes stamp { from { opacity: 0; transform: rotate(-14deg) scale(1.8); } to { opacity: 1; transform: rotate(-14deg) scale(1); } }
   @keyframes grow { from { transform: scaleY(0); } to { transform: scaleY(1); } }
   @keyframes reveal { from { opacity: 0; clip-path: inset(0 100% 0 0); } to { opacity: 1; clip-path: inset(0 0 0 0); } }
 }
