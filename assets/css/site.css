@@ -304,3 +304,5 @@ details p { margin: 10px 0 0; color: var(--ink-2); }
 .offer .price .unit { font-family: var(--sans); font-weight: 600; font-size: 15px; color: var(--ink-2); }
 .terms { margin: 36px 0 0; padding-top: 20px; border-top: 2px solid var(--ink); font-size: 15px; color: var(--ink-2); max-width: 62em; }
 .cta-times { width: 100%; margin: 14px 0 0; font-size: 14px; color: var(--ink-2); }
+.hero-price { width: 100%; margin: 14px 0 0; font-size: 15px; color: var(--ink-2); }
+.hero-price strong { color: var(--ink); font-weight: 700; }
